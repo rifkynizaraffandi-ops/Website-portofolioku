@@ -1,0 +1,39 @@
+CARA PAKAI PORTOFOLIO
+=====================
+
+STRUKTUR FOLDER
+  index.html          -> jangan diubah, ini halamannya
+  css/style.css       -> tampilan (warna, ukuran huruf, jarak)
+  js/main.js          -> mesin website & animasi (biasanya tidak perlu diedit)
+  data/content.js     -> ISI SEMUA TEKS & DAFTAR PROJECT (file yang kamu edit)
+  media/              -> TARUH FOTO DAN VIDEO KAMU DI SINI
+
+CARA MELIHAT HASIL
+  Klik dua kali index.html (terbuka di browser). Setelah mengedit, tekan refresh.
+  Kalau Chrome tidak langsung berubah, tekan Ctrl + Shift + R.
+
+CARA MENAMBAH GAMBAR / VIDEO
+  1. Buat folder baru di dalam media/, misalnya media/proyek-5/
+  2. Masukkan file: cover.jpg (sampul), 01.jpg, 02.jpg (galeri), video.mp4 (opsional)
+  3. Buka data/content.js, salin satu blok project, lalu ubah teks dan path-nya:
+       cover: "media/proyek-5/cover.jpg"
+       gallery: ["media/proyek-5/01.jpg", "media/proyek-5/02.jpg"]
+       video: "media/proyek-5/video.mp4"
+  4. Kalau video kamu di Vimeo/YouTube, isi "embed" dengan link embed-nya
+     (Vimeo: https://player.vimeo.com/video/ID, YouTube: https://www.youtube.com/embed/ID)
+     atau isi "link" supaya muncul tombol "Tonton videonya".
+  Kolom yang tidak dipakai biarkan "" atau [].
+  Kalau file gambar belum ada, website otomatis menampilkan animasi pengganti.
+
+SARAN UKURAN FILE
+  Foto  : lebar 1600-2000 px, format .jpg/.webp, di bawah 500 KB per foto
+  Video : H.264 (.mp4), 1080p, di bawah 50 MB. Video besar lebih baik lewat Vimeo.
+  Nama file: huruf kecil, tanpa spasi (pakai tanda -)
+
+CARA ONLINE (GRATIS)
+  Netlify  : buka app.netlify.com/drop, seret seluruh folder ini ke sana.
+  GitHub Pages: upload folder ke repository, aktifkan Pages di Settings.
+  Lalu sambungkan ke domain sendiri kalau mau (namakamu.com).
+
+MENGUBAH WARNA
+  Buka css/style.css, lihat baris paling atas (:root). Ganti nilai --cyan dan --pink.

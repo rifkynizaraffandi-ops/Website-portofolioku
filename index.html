@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portofolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;500;700&family=Hanken+Grotesk:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="glow" id="glow"></div>
+<div class="peek" id="peek"><img alt=""></div>
+
+<nav><a href="#top" class="d" id="navLogo"></a>
+  <div><a href="#karya">Karya</a><a href="#tentang">Tentang</a><a href="#kontak">Kontak</a></div></nav>
+
+<header class="hero" id="top">
+  <canvas id="facade" aria-hidden="true"></canvas>
+  <div>
+    <h1 class="d"><span><i id="h1a"></i></span><span><i id="h1b"></i></span></h1>
+    <p id="tagline"></p>
+  </div>
+  <button class="hud" id="hud" aria-label="Ganti mode proyeksi">Mode proyeksi: <b id="modeName">Gelombang</b> · klik untuk ganti</button>
+</header>
+
+<section id="showreelSec" hidden>
+  <h2 class="d rv">Showreel</h2>
+  <div class="rv" id="showreelBox"></div>
+</section>
+
+<section id="karya">
+  <h2 class="d rv">Karya terpilih</h2>
+  <div class="list" id="list"></div>
+</section>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Detail proyek">
+  <div id="mmedia"></div>
+  <h3 class="d" id="mt"></h3>
+  <dl class="meta" id="mm"></dl>
+  <p id="md"></p>
+  <a class="btn" id="mlink" target="_blank" rel="noopener" hidden>Tonton videonya</a>
+  <div class="gallery" id="mgal"></div>
+</div>
+<button class="close" id="close">Tutup</button>
+
+<section id="tentang">
+  <h2 class="d rv">Tentang saya</h2>
+  <div class="about">
+    <div class="rv"><div id="aboutText"></div><div class="tools" id="tools"></div></div>
+    <div class="rv" id="skills"></div>
+  </div>
+</section>
+
+<section class="contact" id="kontak">
+  <h2 class="d rv" id="ctaTitle"></h2>
+  <a class="mail rv" id="mail"></a>
+  <div class="soc rv" id="soc"></div>
+</section>
+<footer><span id="copy"></span><span id="avail"></span></footer>
+
+<script src="data/content.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
